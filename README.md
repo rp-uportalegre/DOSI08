@@ -1,5 +1,8 @@
 # Bloco 08 — Portal com integração e deploy contínuos
 
+
+
+
 Aplicação estática em HTML, CSS e JavaScript. O catálogo pode ser  pesquisado por título. O projeto não depende de pacotes npm externos.
 
 Siga a Ficha de Trabalho 08. Trabalhe no VS Code no seu computador e use a consola do VirtualBox para os comandos destinados à VM Alpine.
