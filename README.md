@@ -1,7 +1,6 @@
 # Bloco 08 — Portal com integração e deploy contínuos
 
-
-
+AtualizaçãoManual
 
 Aplicação estática em HTML, CSS e JavaScript. O catálogo pode ser  pesquisado por título. O projeto não depende de pacotes npm externos.
 
